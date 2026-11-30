@@ -1,0 +1,16 @@
+name: Edgrapi
+slug: edgrapi
+description: US government and SEC data as JSON on one API key: SAM.gov contract opportunities and awards, USAspending awards, Grants.gov grants, House STOCK Act trades, LDA lobbying filings and SEC EDGAR filings, also served as a remote MCP server
+categories:
+  - Government
+type: REST
+auth_type: api_key
+is_active: true
+specification:
+  type: openapi
+  url: https://edgrapi.com/openapi.json
+links:
+  - name: Docs / Website
+    url: https://edgrapi.com/docs
+  - name: MCP server
+    url: https://github.com/paperandbeyond23-gif/edgrapi-skills

@@ -1212,6 +1212,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [Data.gov](./pages/data-gov/README.md) - Our aim is to make it easier for
 - [data.parliament.uk](./pages/data-parliament-uk/README.md) - UK&#x27;s parliament Open Data
 - [District of Columbia Open Data](./pages/district-of-columbia-open-data/README.md) - Goal is for this API is to be your platform for developing apps around DC’s freely available, machine readable data
+- [Edgrapi](./pages/edgrapi/README.md) - US government and SEC data as JSON on one API key: SAM.gov contract opportunities and awards, USAspending awards, Grants.gov grants, House STOCK Act trades, LDA lobbying filings and SEC EDGAR filings, also served as a remote MCP server
 - [EPA](./pages/epa/README.md) - United States Environmental Protection Agency API 🆓
 - [EPO](./pages/epo/README.md) - Open Patent Services (OPS) is a web service which provides access to the EPO&#x27;s raw data via a standardised XML interface
 - [FBI Wanted](./pages/fbi-wanted/README.md) - The FBI Wanted API is designed to help developers easily get information on the FBI wanted program
