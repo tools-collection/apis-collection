@@ -174,6 +174,13 @@
 
 - **Author**: 👤 nuclearace
 - **Stars**: ⭐ 122
+### 🛠️ Discord Lua SDK by filispeen
+- **Platform**: `Lua`
+- **Docs**: [📚 Documentation](https://github.com/filispeen/discord.lua)
+
+
+- **Author**: 👤 filispeen
+- **Stars**: ⭐ 2
 
 ## 📬 Contact
 *Not provided*
