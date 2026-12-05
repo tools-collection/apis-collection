@@ -1,0 +1,12 @@
+name: Kausate
+slug: kausate
+description: Real-time company data API connected directly to official company registers, with global coverage
+categories:
+  - Business
+type: REST
+is_free: false
+links:
+  - name: Docs / Website
+    url: https://kausate.com
+  - name: Docs
+    url: https://docs.kausate.com
