@@ -1,0 +1,11 @@
+name: WayMatrix
+slug: waymatrix
+description: Driving time and distance matrices, directions and isochrones for North America. Free plan of 25,000 elements a month.
+categories:
+  - Maps & Geo
+  - Transportation
+type: REST
+is_free: false
+links:
+  - name: Docs / Website
+    url: https://docs.waymatrix.io/api
