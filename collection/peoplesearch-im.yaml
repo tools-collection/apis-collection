@@ -1,0 +1,16 @@
+name: PeopleSearch.im
+slug: peoplesearch-im
+description: Plain-English B2B people search, LinkedIn profile enrichment, company lookup, and live SMTP-verified work email finder API with Python/TypeScript SDKs and an official MCP server.
+categories:
+  - Business
+  - Email & SMS
+  - Validation & Verification
+type: REST
+is_free: true
+links:
+  - name: Website
+    url: https://peoplesearch.im
+  - name: API Documentation
+    url: https://peoplesearch.im/docs
+  - name: OpenAPI Specification
+    url: https://peoplesearch.im/openapi.json
