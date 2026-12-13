@@ -1,0 +1,21 @@
+name: PeptideCompare.co US Peptide & NAD+ Price API
+slug: peptidecompare
+description: >-
+  No-auth public JSON API returning verified cash prices across 457 US prescribing
+  telehealth clinics (2,566 verified cash prices normalized to 30-day pricing) for
+  prescribed NAD+, sermorelin, BPC-157, glutathione, tesamorelin, GHK-Cu, and
+  peptide blends, alongside FDA 503A compounding status. Open dataset licensed CC BY 4.0.
+categories:
+  - Health
+type: REST
+is_free: true
+contact: hello@peptidecompare.co
+specification:
+  type: openapi
+  url: https://peptidecompare.co/openapi.json
+  version: "3.1.0"
+links:
+  - name: Docs / Website
+    url: https://peptidecompare.co/developers
+  - name: Open Dataset (Zenodo DOI)
+    url: https://doi.org/10.5281/zenodo.25139094
