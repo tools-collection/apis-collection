@@ -1274,6 +1274,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [FoodData Central](./pages/food-data-central/README.md) - USDA FoodData Central API provides detailed nutritional information for branded foods, standard references, and experimental data 🆓
 - [Getguidelines](./pages/getguidelines/README.md) - Get personalized clinical recommendations using parameters such as weight, blood pressure, age, etc
 - [Google Genomics API](./pages/google-genomics-api/README.md) - Beta This product or feature is covered by the Pre-GA Offerings Terms of the Google Cloud Platform Terms of Service
+- [Health Vietnam](./pages/health-vietnam/README.md) - Open 15-language evidence-based health reference API (8 live site editions and 7 gateway locales) with medical guide search, knowledge graph, and stateless clinical calculators 🆓
 - [Healthcare.gov](./pages/healthcare-gov/README.md) - HealthCare
 - [Infermedica API](./pages/infermedica-api/README.md) - The most advanced Symptom Checker and Patient Triage API
 - [kanye.rest](./pages/kanye-rest/README.md) - A free REST API for random Kanye West quotes
