@@ -1,0 +1,18 @@
+name: Health Vietnam
+slug: health-vietnam
+description: Open 15-language evidence-based health reference API (8 live site editions and 7 gateway locales) with medical guide search, knowledge graph, and stateless clinical calculators. No authentication required, HTTPS and CORS enabled.
+categories:
+  - Health
+type: REST
+auth_type: none
+is_free: true
+is_active: true
+specification:
+  type: openapi
+  url: https://healthvietnam.com/openapi.json
+  version: https://healthvietnam.com/openapi.json
+links:
+  - name: Docs / Website
+    url: https://healthvietnam.com/en/ai-agent
+  - name: GitHub
+    url: https://github.com/healthvietnam/healthvietnam.com
