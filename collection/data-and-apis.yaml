@@ -1,0 +1,25 @@
+name: Data and APIs
+slug: data-and-apis
+description: Catalogue of 134 REST APIs over public and official datasets, such as sanctions screening, company
+  registries, EU VAT validation, barcode lookup, IP intelligence and public holidays, all behind one API key. Each API
+  has an OpenAPI 3.1 specification, and a remote MCP server exposes the catalogue to AI agents. Free plan of 500
+  tokens a month without a card; paid plans from $6.99 a month; most calls cost 1 token.
+categories:
+  - Government
+  - Statistics & Data
+  - Validation & Verification
+type: REST
+is_free: false
+auth_type: api_key
+contact: roy@dataandapis.com
+links:
+  - name: Docs / Website
+    url: https://dataandapis.com/
+  - name: API catalogue
+    url: https://dataandapis.com/apis
+  - name: Catalogue summary (llms.txt)
+    url: https://dataandapis.com/llms.txt
+  - name: Remote MCP server setup
+    url: https://dataandapis.com/mcp/setup
+  - name: MCP server repository
+    url: https://github.com/Data-And-Apis/dataandapis-mcp
