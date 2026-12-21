@@ -1,0 +1,19 @@
+name: DataToll
+slug: datatoll
+description: Free zero-auth REST API and MCP gateway for 8 live public commercial data sources, including Google Patents, Shopify storefronts, Google Ads Transparency, ATS job boards, App Store and Google Play reviews, YouTube transcripts, public Telegram channels, and UK Companies House.
+categories:
+  - Business
+  - Development
+type: REST
+is_free: true
+is_active: true
+auth_type: none
+rate_limits: 20 calls per IP per 24h (8/min), up to 20 validated records per call
+contact: support@datatoll.app
+links:
+  - name: Docs / Website
+    url: https://datatoll.app/developers
+  - name: Catalog JSON
+    url: https://datatoll.app/v1/catalog
+  - name: GitHub
+    url: https://github.com/ByKite/datatoll-mcp
