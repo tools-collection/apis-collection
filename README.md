@@ -415,6 +415,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [Braintree](./pages/braintree/README.md) - Specializes in mobile and web payment systems for ecommerce companies
 - [Clearbit Logo](./pages/clearbit-logo/README.md) - If you’re only interested in a Company’s logo, and don’t need any other data about the company, you can use our Logo API
 - [Clust](./pages/clust/README.md) - The best way to gather anyone’s documents, directly from your app &amp; without hassle
+- [DataToll](./pages/datatoll/README.md) - Free zero-auth REST API and MCP gateway for 8 live public commercial data sources, including Google Patents, Shopify storefronts, Google Ads Transparency, ATS job boards, App Store and Google Play reviews, YouTube transcripts, public Telegram channels, and UK Companies House 🆓
 - [Ecart](./pages/ecart/README.md) - Data is offered in JSON format
 - [Elasticpath](./pages/elasticpath/README.md) - Provides the full commerce solution to bring your unique, revenue-driving experiences to life, fast
 - [Enigma Public](./pages/enigma-public/README.md) - Enigma Businesses provides the most accurate and reliable information on small and medium businesses in real-time
@@ -707,6 +708,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [Countly](./pages/countly/README.md) - Countly is the best analytics platform to understand and enhance customer journeys in web, desktop and mobile applications
 - [Creative Commons Catalog](./pages/creative-commons-catalog/README.md) - The Creative Commons Catalog API (&#x27;cccatalog-api&#x27;) is a system that allows programmatic access to public domain digital media
 - [Datadog](./pages/datadog/README.md) - Datadog&#x27;s API provides access to metrics, logs, traces, monitors, dashboards, and alerts
+- [DataToll](./pages/datatoll/README.md) - Free zero-auth REST API and MCP gateway for 8 live public commercial data sources, including Google Patents, Shopify storefronts, Google Ads Transparency, ATS job boards, App Store and Google Play reviews, YouTube transcripts, public Telegram channels, and UK Companies House 🆓
 - [Deno Deploy](./pages/deno-deploy/README.md) - Deno Deploy API manages projects and deployments on Deno&#x27;s edge JavaScript/TypeScript runtime 🆓
 - [DEV.to (Forem)](./pages/dev-to/README.md) - DEV 🆓
 - [DigitalOcean Status](./pages/digitalocean-status/README.md) - API exists to let users of the DigitalOcean status page programmatically access various elements on the page
