@@ -1,0 +1,14 @@
+name: MixAI
+slug: mixai
+description: Access DeepSeek, Qwen and Claude with an OpenAI-compatible API. Compare model prices and supported endpoints across routing groups.
+categories:
+  - AI & ML
+type: REST
+is_free: false
+is_active: true
+auth_type: bearer
+links:
+  - name: Website
+    url: https://imixai.xyz/
+  - name: Model catalog and API examples
+    url: https://imixai.xyz/pricing
