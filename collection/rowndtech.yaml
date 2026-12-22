@@ -1,0 +1,11 @@
+name: ROWNDTECH
+slug: rowndtech
+description: Live air temperature for 81 airports used by weather prediction markets, a new figure every minute
+  in tenths of a degree, with the day high and low and the time they were reached. REST and WebSocket.
+categories:
+  - Weather
+type: REST
+is_free: false
+links:
+  - name: Docs / Website
+    url: https://rowndtech.com/#api
