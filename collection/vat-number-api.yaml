@@ -1,0 +1,13 @@
+name: VAT Number API
+slug: vat-number-api
+description: REST API that validates EU VAT numbers live against VIES and checks the format of VAT and tax IDs for several non-EU countries (GB, CH, NO, AU). JSON response with company name and address, 20 free checks per day, Pro plan with API key
+categories:
+  - Finance & Economics
+  - Validation & Verification
+  - Commerce
+type: REST
+is_free: false
+logo: null
+links:
+  - name: Docs / Website
+    url: https://vatnumberapi.com
