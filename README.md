@@ -159,6 +159,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [Microsoft Azure Machine Learning API](./pages/microsoft-azure-machine-learning-api/README.md) - Azure Cognitive Services brings AI within reach of every developer through a family of APIs that don’t require machine-learning expertise
 - [Microsoft Cognitive Services](./pages/microsoft-cognitive-services/README.md) - A comprehensive family of AI services and cognitive APIs to help you build intelligent apps
 - [Mistral AI](./pages/mistral-ai/README.md) - Mistral AI provides access to open and proprietary language models including Mistral Large, Mistral Small, and Codestral for text generation, coding, and embeddings
+- [MixAI](./pages/mixai/README.md) - Access DeepSeek, Qwen and Claude with an OpenAI-compatible API
 - [MLScrape](./pages/mlscrape/README.md) - MLScrape is an API that allows you to scrape data from any online shop without having to maintain your own web scraper - simply send the product URL to our API
 - [Nudity Detection Api](./pages/nudity-detection-api/README.md) - io detects nudity in images and helps to recognise and filter undesired content
 - [ObjectCut](./pages/objectcut/README.md) - Automatic background removal real-time service powered by AI
