@@ -176,6 +176,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [Ryft](./pages/ryft/README.md) - Integrate the Ryft ONE’s data analysis capabilities into existing big data environments for faster data analysis and real-time intelligence
 - [Semantira](./pages/semantira/README.md) - To get started check out Install the SDK
 - [Sentim-API](./pages/sentim-api/README.md) - A free API for sentiment analysis
+- [SettleSports (formerly Lumify)](./pages/lumify/README.md) - Agent-ready sports intelligence API 🆓
 - [Shotstack](./pages/shotstack/README.md) - Shotstack API enables programmatic video editing and generation
 - [SpeechText.AI API](./pages/speechtext-ai-api/README.md) - Cloud Speech Recognition API
 - [Stability AI](./pages/stability-ai/README.md) - Stability AI&#x27;s API provides access to Stable Diffusion and SDXL models for image generation, editing, and upscaling
@@ -2001,6 +2002,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [Oddsapi](./pages/oddsapi/README.md) - Sports data API provides live and historical sports data from all around the world
 - [Open Food Facts](./pages/open-food-facts/README.md) - Open Food Facts is a database of food products with ingredients, allergens, nutrition facts and all the tidbits of information we can find on product labels 🆓
 - [PandaScore](./pages/pandascore/README.md) - Get events and detailed match data in real time from major league tournaments, or fetch data about players, tournaments, leagues, matches, teams and more
+- [SettleSports](./pages/lumify/README.md) - Agent-ready sports intelligence API 🆓
 - [Strava](./pages/strava/README.md) - API for accessing and managing data about athletes, activities and segments
 - [SuredBits](./pages/suredbits/README.md) - This API allows you to query our NFL, NBA and Crypto Exchange data
 - [The Sports Db](./pages/the-sports-db/README.md) - With the Sports DB API you can query teams, players in teams, player details, player contract details, and just about any player or team data from a broad range of sports (from soccer/football to handball)
