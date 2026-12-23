@@ -1,4 +1,4 @@
-name: Lumify
+name: SettleSports (formerly Lumify)
 slug: lumify
 description: Agent-ready sports intelligence API. Real-time schedules, live scores, odds, line movement, public betting splits, and explainable AI bet confidence across MLB, NFL, NCAAF, NCAAB, NBA, NHL, tennis, and soccer.
 categories:
@@ -8,6 +8,6 @@ type: REST
 is_free: true
 links:
   - name: Docs / Website
-    url: https://lumify.ai
+    url: https://settlesports.com
   - name: API Reference
-    url: https://lumify.ai/docs/reference
+    url: https://settlesports.com/docs/reference

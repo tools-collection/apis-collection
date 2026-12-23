@@ -155,7 +155,6 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [Lexalytics](./pages/semantria/README.md) - Flexible natural language processing APIs and complete text analytics platform solutions for data analytics companies and data analyst teams
 - [Lexigram](./pages/lexigram/README.md) - io
 - [LUIS AI](./pages/luis-ai/README.md) - Language Understanding Intelligent Service offers a fast and effective way of adding language understanding to applications
-- [Lumify](./pages/lumify/README.md) - Agent-ready sports intelligence API 🆓
 - [MeaningCloud](./pages/meaningcloud/README.md) - Text analysis APIs for topic extraction, sentiment analysis, automatic classification, morphosyntactic analysis, language detection and more
 - [Microsoft Azure Machine Learning API](./pages/microsoft-azure-machine-learning-api/README.md) - Azure Cognitive Services brings AI within reach of every developer through a family of APIs that don’t require machine-learning expertise
 - [Microsoft Cognitive Services](./pages/microsoft-cognitive-services/README.md) - A comprehensive family of AI services and cognitive APIs to help you build intelligent apps
@@ -177,6 +176,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [Ryft](./pages/ryft/README.md) - Integrate the Ryft ONE’s data analysis capabilities into existing big data environments for faster data analysis and real-time intelligence
 - [Semantira](./pages/semantira/README.md) - To get started check out Install the SDK
 - [Sentim-API](./pages/sentim-api/README.md) - A free API for sentiment analysis
+- [SettleSports (formerly Lumify)](./pages/lumify/README.md) - Agent-ready sports intelligence API 🆓
 - [Shotstack](./pages/shotstack/README.md) - Shotstack API enables programmatic video editing and generation
 - [SpeechText.AI API](./pages/speechtext-ai-api/README.md) - Cloud Speech Recognition API
 - [Stability AI](./pages/stability-ai/README.md) - Stability AI&#x27;s API provides access to Stable Diffusion and SDXL models for image generation, editing, and upscaling
@@ -1995,7 +1995,6 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [Google Fitness API](./pages/google-fitness-api/README.md) - Google Fit is an open ecosystem that makes it easy to store, access, and manage fitness data
 - [HealthGraph](./pages/healthgraph/README.md) - RunKeeper&#x27;s web-based HealthGraph API presents Health Graph data, and provides information about a user and friends
 - [JCDecaux Bike](./pages/jcdecaux-bike/README.md) - From the location of the bike stations to the availability of bikes and parking spaces in real time, use our data to experiment new representations or to provide innovative and useful services to users
-- [Lumify](./pages/lumify/README.md) - Agent-ready sports intelligence API 🆓
 - [NBA Stats](./pages/nba-stats/README.md) - Current and historical NBA Statistics
 - [Nfl Arrests](./pages/nfl-arrests/README.md) - NFL Arrest provides an interactive visualized database of National Football League player Arrests &amp; Charges
 - [NHL Records and Stats](./pages/nhl-records-and-stats/README.md) - Documenting the publicly accessible portions of the NHL API
@@ -2003,6 +2002,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [Oddsapi](./pages/oddsapi/README.md) - Sports data API provides live and historical sports data from all around the world
 - [Open Food Facts](./pages/open-food-facts/README.md) - Open Food Facts is a database of food products with ingredients, allergens, nutrition facts and all the tidbits of information we can find on product labels 🆓
 - [PandaScore](./pages/pandascore/README.md) - Get events and detailed match data in real time from major league tournaments, or fetch data about players, tournaments, leagues, matches, teams and more
+- [SettleSports](./pages/lumify/README.md) - Agent-ready sports intelligence API 🆓
 - [Strava](./pages/strava/README.md) - API for accessing and managing data about athletes, activities and segments
 - [SuredBits](./pages/suredbits/README.md) - This API allows you to query our NFL, NBA and Crypto Exchange data
 - [The Sports Db](./pages/the-sports-db/README.md) - With the Sports DB API you can query teams, players in teams, player details, player contract details, and just about any player or team data from a broad range of sports (from soccer/football to handball)

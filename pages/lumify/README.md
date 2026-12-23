@@ -1,4 +1,4 @@
-# 📦 [Lumify](https://lumify.ai)
+# 📦 [SettleSports (formerly Lumify)](https://settlesports.com)
 
 
 > **Agent-ready sports intelligence API. Real-time schedules, live scores, odds, line movement, public betting splits, and explainable AI bet confidence across MLB, NFL, NCAAF, NCAAB, NBA, NHL, tennis, and soccer.**
@@ -17,8 +17,8 @@
 *Not specified*
 
 ## 🔗 Links
-- [Docs / Website](https://lumify.ai)
-- [API Reference](https://lumify.ai/docs/reference)
+- [Docs / Website](https://settlesports.com)
+- [API Reference](https://settlesports.com/docs/reference)
 
 ## 🧰 Libraries
 *No libraries available*
