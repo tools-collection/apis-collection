@@ -1,0 +1,10 @@
+name: Autentify Verify
+slug: autentify-verify
+description: Email verification API. Returns deliverable, undeliverable, risky or unknown for each address, with the reason.
+categories:
+  - Business
+type: REST
+is_free: true
+links:
+  - name: Docs / Website
+    url: https://autentify.io/docs/

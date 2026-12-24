@@ -410,6 +410,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 
 ### Business 👔
 - [Adzuna](./pages/adzuna/README.md) - Get the very latest ads and data with Adzuna&#x27;s API
+- [Autentify Verify](./pages/autentify-verify/README.md) - Email verification API 🆓
 - [Basecamp API](./pages/basecamp-api/README.md) - A web based system for managing collaborative projects
 - [Box](./pages/box/README.md) - Explore the Box APIs and SDKs to use for app development,
 - [Braintree](./pages/braintree/README.md) - Specializes in mobile and web payment systems for ecommerce companies
