@@ -1355,6 +1355,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [Thumbnails Cloud](./pages/thumbnails-cloud/README.md) - Cloud API generates JPG and PDF file previews for all common document formats, using a super simple API
 - [Tinypng](./pages/tinypng/README.md) - TinyPNG API will help you compress and reduce the size of your JPEF and PNG files
 - [Unsplash](./pages/unsplash/README.md) - but for photos. Lorem Ipsum. Lorem Ipsum
+- [Vehicle Imagery API](./pages/vehicle-imagery-api/README.md) - Studio images of cars by brand, model, year, trim, factory paint color and camera view
 - [WebPurify](./pages/webpurify/README.md) - Provides live image moderation by humans or AI-based image moderation service
 - [Yahoo Map Image API](./pages/yahoo-map-image-api/README.md) - Measure, monetize, advertise and improve your apps with Yahoo tools
 
@@ -2220,6 +2221,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [NHTSA](./pages/nhtsa/README.md) - Catalog Vehicle Listing (vPIC) Application Programming Interface (API) provides different ways to gather information on Vehicles and their specifications
 - [Open Charge Map](./pages/open-charge-map/README.md) - Open Charge Map is a non-commercial, non-profit, electric vehicle data service hosted and supported by a community of businesses, charities, developers and interested parties around the world
 - [Smartcar](./pages/smartcar/README.md) - Build web and mobile apps that communicate with vehicles
+- [Vehicle Imagery API](./pages/vehicle-imagery-api/README.md) - Studio images of cars by brand, model, year, trim, factory paint color and camera view
 
 ### Video & Media 🎥
 - [Acoustid](./pages/acoustid/README.md) - Web Service The AcoustID web service currently supports only two operations, searching in the fingerprint database and submitting new fingerprints into the database
