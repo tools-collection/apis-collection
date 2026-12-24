@@ -1,0 +1,22 @@
+name: Vehicle Imagery API
+slug: vehicle-imagery-api
+description: Studio images of cars by brand, model, year, trim, factory paint color and camera view
+categories:
+  - Vehicles
+  - Images & Photography
+type: REST
+is_free: false
+is_active: true
+auth_type: api_key
+specification:
+  type: openapi
+  url: https://api.vehicleimagery.com/api/openapi.json
+links:
+  - name: Docs / Website
+    url: https://vehicleimagery.com/documentation
+libraries:
+  - name: Vehicle Imagery SDK
+    documentation_url: https://github.com/vehicleimagery/vehicleimagery-sdk
+    source_code_url: https://github.com/vehicleimagery/vehicleimagery-sdk
+    platform: TypeScript
+    author: Vehicle Imagery
