@@ -1,7 +1,7 @@
 # 📦 [SportScore](https://sportscore.com/developers/)
 
 
-> **Free sports data REST API with JSON responses and open CORS: live scores, fixtures and results, match details, standings, head-to-head, top scorers and player statistics for football (soccer), basketball (including NBA), cricket and tennis. No API key required; the free tier requires a visible &quot;Powered by SportScore&quot; link on pages that display the data.**
+> **Free sports data REST API with no key required (the free tier requires a visible &quot;Powered by SportScore&quot; link where the data is shown), JSON responses and open CORS: live scores, fixtures and results, match details, standings, head-to-head, top scorers and player statistics for football (soccer), basketball (including NBA), cricket and tennis.**
 
 ## 📝 Details
 - **Categories**: [Sport & Fitness](https://github.com/tools-collection/apis-collection#sport--fitness-)
@@ -11,7 +11,7 @@
 - **Status**: `Active`
 
 ## 🚦 Rate Limits
-About 10,000 requests per 24 hours per IP on the free tier
+About 10,000 requests per 24 hours per IP on the free tier (free with attribution link)
 
 ## 📖 Specification
 - **Type**: `openapi`

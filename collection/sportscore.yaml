@@ -1,17 +1,16 @@
 name: SportScore
 slug: sportscore
 description: >-
-  Free sports data REST API with JSON responses and open CORS: live scores, fixtures and results, match details,
-  standings, head-to-head, top scorers and player statistics for football (soccer), basketball (including NBA), cricket
-  and tennis. No API key required; the free tier requires a visible "Powered by SportScore" link on pages that display
-  the data.
+  Free sports data REST API with no key required (the free tier requires a visible "Powered by SportScore" link where
+  the data is shown), JSON responses and open CORS: live scores, fixtures and results, match details, standings,
+  head-to-head, top scorers and player statistics for football (soccer), basketball (including NBA), cricket and tennis.
 categories:
   - Sport & Fitness
 type: REST
 is_free: true
 is_active: true
 auth_type: none
-rate_limits: About 10,000 requests per 24 hours per IP on the free tier
+rate_limits: About 10,000 requests per 24 hours per IP on the free tier (free with attribution link)
 contact: api@sportscore.com
 specification:
   type: openapi
