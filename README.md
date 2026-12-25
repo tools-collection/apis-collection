@@ -1044,6 +1044,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [ExchangeRate-API.com](./pages/exchangerate-api-com/README.md) - Accurate &amp; reliable Exchange Rates API trusted by tens of thousands of developers since 2010 🆓
 - [ExchangeRatesAPI.io](./pages/exchangeratesapi-io/README.md) - Exchange rates API is a free service for current and historical foreign exchange rates published by the European Central Bank
 - [Financial Modeling Prep](./pages/financial-modeling-prep/README.md) - Access all stocks discounted cash flow statements, market price, stock markets news, and learn more about Financial Modeling
+- [FinHot](./pages/finhot/README.md) - Free bilingual (English and Chinese) financial news and market intelligence REST API covering ranked hot topics, clustered stories, daily/weekly/monthly briefings, RSS feeds, and a read-only remote MCP server 🆓
 - [Finnhub](./pages/finnhub/README.md) - Finnhub&#x27;s API provides real-time stock prices, company fundamentals, earnings estimates, news sentiment, and alternative data for 60+ global exchanges and crypto markets 🆓
 - [Fixer.io](./pages/fixer-io/README.md) - The API tracks rates published daily by the European Central Bank
 - [Frankfurter.app](./pages/frankfurter-app/README.md) - Frankfurter currency data API
@@ -1593,6 +1594,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [Currents](./pages/currents/README.md) - Currents - Capture the world news through simple json News API
 - [Faroo](./pages/faroo/README.md) - Alternative to Google Web Search API / Google News Search API, allows you to search news within dates, fetch trending news, topics and terms
 - [Feedbin](./pages/feedbin/README.md) - Feedbin API Documentation
+- [FinHot](./pages/finhot/README.md) - Free bilingual (English and Chinese) financial news and market intelligence REST API covering ranked hot topics, clustered stories, daily/weekly/monthly briefings, RSS feeds, and a read-only remote MCP server 🆓
 - [Gapi](./pages/gapi/README.md) - Unofficial Google News API
 - [Gnews](./pages/gnews/README.md) - Unofficial Google News API
 - [Hacker News](./pages/hacker-news/README.md) - Documentation and Samples for the Official HN API
