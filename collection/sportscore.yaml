@@ -1,0 +1,30 @@
+name: SportScore
+slug: sportscore
+description: >-
+  Free sports data REST API with no key required (the free tier requires a visible "Powered by SportScore" link where
+  the data is shown), JSON responses and open CORS: live scores, fixtures and results, match details, standings,
+  head-to-head, top scorers and player statistics for football (soccer), basketball (including NBA), cricket and tennis.
+categories:
+  - Sport & Fitness
+type: REST
+is_free: true
+is_active: true
+auth_type: none
+rate_limits: About 10,000 requests per 24 hours per IP on the free tier (free with attribution link)
+contact: sportscorexx@gmail.com
+specification:
+  type: openapi
+  url: https://sportscore.com/developers/openapi.yaml
+  version: 3.0.3
+links:
+  - name: Docs / Website
+    url: https://sportscore.com/developers/
+  - name: Terms of Use
+    url: https://sportscore.com/developers/terms/
+libraries:
+  - name: sportscore
+    description: Python client for the SportScore API
+    documentation_url: https://pypi.org/project/sportscore/
+    source_code_url: https://github.com/Backspace-me/sportscore-py
+    platform: Python
+    author: SportScore
