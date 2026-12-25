@@ -33,7 +33,7 @@ About 10,000 requests per 24 hours per IP on the free tier (free with attributio
 
 
 ## 📬 Contact
-📧 api@sportscore.com
+📧 sportscorexx@gmail.com
 
 ## 💬 Discussion
 *Not provided*

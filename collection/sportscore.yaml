@@ -11,7 +11,7 @@ is_free: true
 is_active: true
 auth_type: none
 rate_limits: About 10,000 requests per 24 hours per IP on the free tier (free with attribution link)
-contact: api@sportscore.com
+contact: sportscorexx@gmail.com
 specification:
   type: openapi
   url: https://sportscore.com/developers/openapi.yaml
