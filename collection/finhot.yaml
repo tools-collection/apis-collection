@@ -1,0 +1,30 @@
+name: FinHot
+slug: finhot
+description: Free bilingual (English and Chinese) financial news and market intelligence REST API covering ranked hot topics, clustered stories, daily/weekly/monthly briefings, RSS feeds, and a read-only remote MCP server. No API key required.
+categories:
+  - Finance & Economics
+  - News & Feeds
+type: REST
+is_free: true
+is_active: true
+auth_type: none
+tags:
+  - finance
+  - news
+  - bilingual
+  - mcp
+  - rss
+  - market-intelligence
+specification:
+  type: openapi
+  url: https://finhot.wangdada8208.xyz/openapi-v1.json
+  version: "3.1.0"
+links:
+  - name: Docs / Agent Guide
+    url: https://finhot.wangdada8208.xyz/en/agent
+  - name: Web App
+    url: https://finhot.wangdada8208.xyz/en
+  - name: RSS Feed (EN)
+    url: https://finhot.wangdada8208.xyz/en/feed.xml
+  - name: MCP Repository
+    url: https://github.com/wangdada8208/finhot-mcp
