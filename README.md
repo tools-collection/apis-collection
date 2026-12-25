@@ -2001,6 +2001,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [Oddsapi](./pages/oddsapi/README.md) - Sports data API provides live and historical sports data from all around the world
 - [Open Food Facts](./pages/open-food-facts/README.md) - Open Food Facts is a database of food products with ingredients, allergens, nutrition facts and all the tidbits of information we can find on product labels 🆓
 - [PandaScore](./pages/pandascore/README.md) - Get events and detailed match data in real time from major league tournaments, or fetch data about players, tournaments, leagues, matches, teams and more
+- [SportScore](./pages/sportscore/README.md) - Free sports data REST API with JSON responses and open CORS: live scores, fixtures and results, match details, standings, head-to-head, top scorers and player statistics for football (soccer), basketball (including NBA), cricket and tennis 🆓
 - [Strava](./pages/strava/README.md) - API for accessing and managing data about athletes, activities and segments
 - [SuredBits](./pages/suredbits/README.md) - This API allows you to query our NFL, NBA and Crypto Exchange data
 - [The Sports Db](./pages/the-sports-db/README.md) - With the Sports DB API you can query teams, players in teams, player details, player contract details, and just about any player or team data from a broad range of sports (from soccer/football to handball)
