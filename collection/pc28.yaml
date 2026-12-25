@@ -1,0 +1,14 @@
+name: PC28
+slug: pc28
+description: Canadian PC28 lottery draw results from BCLC Keno — 144,000+ draws since 2026-01-01 with sum/size/parity statistics, omission values and streaks
+categories:
+  - Statistics & Data
+  - Casino & Gambling
+type: REST
+is_free: true
+links:
+  - name: Docs / Website
+    url: https://pc2f.cc/docs.html
+  - name: OpenAPI 3.1 spec
+    url: https://github.com/ChenQs/pc28-api/blob/main/openapi.yaml
+is_active: true

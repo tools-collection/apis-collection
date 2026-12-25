@@ -484,6 +484,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 ### Casino & Gambling 🎰
 - [Lottery Number Generation](./pages/lottery-number-generation/README.md) - Hundereds of lottery games from various countries are supported
 - [Oddsapi](./pages/oddsapi/README.md) - Sports data API provides live and historical sports data from all around the world
+- [PC28](./pages/pc28/README.md) - Canadian PC28 lottery draw results from BCLC Keno — 144,000+ draws since 2026-01-01 with sum/size/parity statistics, omission values and streaks 🆓
 
 ### Chats & Messaging 💬
 - [Ably](./pages/ably/README.md) - API for making cross-protocol realtime communication between devices easy
@@ -2028,6 +2029,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [Open Government, Taiwan](./pages/open-government-taiwan/README.md) - Taiwan&#x27;s open data and public service APIs
 - [OpenCorporates](./pages/opencorporates/README.md) - World&#x27;s largest open database of companies
 - [PandaScore](./pages/pandascore/README.md) - Get events and detailed match data in real time from major league tournaments, or fetch data about players, tournaments, leagues, matches, teams and more
+- [PC28](./pages/pc28/README.md) - Canadian PC28 lottery draw results from BCLC Keno — 144,000+ draws since 2026-01-01 with sum/size/parity statistics, omission values and streaks 🆓
 - [Power BI REST API](./pages/powerbi/README.md) - Power BI&#x27;s REST API manages datasets, reports, dashboards, workspaces, and data refreshes
 - [Prague Opendata](./pages/prague-opendata/README.md) - Prague City Open Data
 - [Tableau REST API](./pages/tableau/README.md) - Tableau&#x27;s REST API manages workbooks, views, data sources, projects, and users on Tableau Server and Tableau Cloud
