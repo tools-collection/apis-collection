@@ -1,6 +1,6 @@
 name: Vehicle Imagery API
 slug: vehicle-imagery-api
-description: Studio images of cars by brand, model, year, trim, factory paint color and camera view
+description: Studio images of cars by brand, model, year, factory paint color and camera view
 categories:
   - Vehicles
   - Images & Photography

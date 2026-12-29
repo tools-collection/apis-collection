@@ -1,7 +1,7 @@
 # 📦 [Vehicle Imagery API](https://vehicleimagery.com/documentation)
 
 
-> **Studio images of cars by brand, model, year, trim, factory paint color and camera view**
+> **Studio images of cars by brand, model, year, factory paint color and camera view**
 
 ## 📝 Details
 - **Categories**: [Vehicles](https://github.com/tools-collection/apis-collection#vehicles-), [Images & Photography](https://github.com/tools-collection/apis-collection#images--photography-)
