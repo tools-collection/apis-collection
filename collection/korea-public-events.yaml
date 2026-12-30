@@ -1,0 +1,24 @@
+name: Korea Public Events
+slug: korea-public-events
+description: Daily-updated static JSON API of Korean public-institution giveaway events (quizzes, surveys, gifticons) with deadlines, verified answers and guides. No auth, HTTPS and CORS enabled; OpenAPI 3.1 and llms.txt are published. Responses also include a separate sponsored-ad object.
+categories:
+  - Events
+  - Government
+  - Statistics & Data
+type: REST
+is_free: true
+is_active: true
+auth_type: none
+specification:
+  type: OpenAPI
+  url: https://maldives7700-commits.github.io/openapi.json
+  version: 3.1.0
+links:
+  - name: Docs / Website
+    url: https://maldives7700-commits.github.io/openapi.json
+  - name: Website
+    url: https://maldives7700-commits.github.io/
+  - name: llms.txt
+    url: https://maldives7700-commits.github.io/llms.txt
+  - name: llms-en.txt
+    url: https://maldives7700-commits.github.io/llms-en.txt
