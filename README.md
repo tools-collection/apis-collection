@@ -1003,6 +1003,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [Bandsintown](./pages/bandsintown/README.md) - The Bandsintown API is designed for artists and enterprises representing artists
 - [EventBrite](./pages/eventbrite/README.md) - Eventbrite Python SDK
 - [Eventful API](./pages/eventful-api/README.md) - Eventful is a leading digital media company connecting consumers with entertainment, movies and local events
+- [Korea Public Events](./pages/korea-public-events/README.md) - Daily-updated static JSON API of Korean public-institution giveaway events (quizzes, surveys, gifticons) with deadlines, verified answers and guides 🆓
 - [Meetup.com](./pages/meetup-com/README.md) - Find groups that host online or in person events and meet people in your local community who share your interests
 - [Picatic](./pages/picatic/README.md) - Sell tickets directly from your app or website
 - [Songkick](./pages/songkick/README.md) - Find live music near you, track your favorite artists, get instant concert alerts and buy tickets for all the best upcoming concerts
@@ -1223,6 +1224,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [Icelandic APIs](./pages/icelandic-apis/README.md) - The purpose of APIs
 - [Ireland](./pages/ireland/README.md) - Central bank of Ireland
 - [ITA&#x27;s Data Services Platform](./pages/itas-data-services-platform/README.md) - The Data Services Platform from the International Trade Administration (ITA) provides direct access to authoritative information on U 🆓
+- [Korea Public Events](./pages/korea-public-events/README.md) - Daily-updated static JSON API of Korean public-institution giveaway events (quizzes, surveys, gifticons) with deadlines, verified answers and guides 🆓
 - [Moldova](./pages/moldova/README.md) - Central bank of Moldova
 - [Myanmar](./pages/myanmar/README.md) - Central bank of New Myanmar
 - [National Bank of Ukraine](./pages/national-bank-of-ukraine/README.md) - National Bank of Ukraine
@@ -2022,6 +2024,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [EPO](./pages/epo/README.md) - Open Patent Services (OPS) is a web service which provides access to the EPO&#x27;s raw data via a standardised XML interface
 - [GBIF](./pages/gbif/README.md) - Free and open access to biodiversity data
 - [HouseCanary Analytics API](./pages/housecanary-analytics-api/README.md) - Real estate investors and lenders can make decisions in seconds that used to take weeks, using the most accurate proprietary and public record data available
+- [Korea Public Events](./pages/korea-public-events/README.md) - Daily-updated static JSON API of Korean public-institution giveaway events (quizzes, surveys, gifticons) with deadlines, verified answers and guides 🆓
 - [Looker](./pages/looker/README.md) - Looker&#x27;s REST API manages dashboards, looks, queries, users, and data connections
 - [Open Food Facts](./pages/open-food-facts/README.md) - Open Food Facts is a database of food products with ingredients, allergens, nutrition facts and all the tidbits of information we can find on product labels 🆓
 - [Open Government, Canada](./pages/open-government-canada/README.md) - Collaborative open source project led by the Government of Canada
