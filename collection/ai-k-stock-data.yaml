@@ -1,0 +1,30 @@
+name: AI K-Stock Data
+slug: ai-k-stock-data
+description: Free, keyless Korean stock data API — KOSPI·KOSDAQ·KONEX T+1 settled closing prices, DART disclosures with receipt time, earnings, PER/PBR, daily history and rankings — as JSON/CSV and a remote MCP server.
+categories:
+  - Finance & Economics
+  - AI & ML
+type: REST
+is_free: true
+is_active: true
+auth_type: none
+tags:
+  - finance
+  - stocks
+  - korea
+  - mcp
+  - dart
+  - open-data
+specification:
+  type: openapi
+  url: https://aikstockdata.com/openapi.json
+  version: "3.1.0"
+links:
+  - name: Docs / Website
+    url: https://aikstockdata.com
+  - name: API Docs (English)
+    url: https://aikstockdata.com/en/api
+  - name: llms.txt
+    url: https://aikstockdata.com/llms.txt
+  - name: GitHub (site code, MIT)
+    url: https://github.com/na77tech-creator/aikstockdata

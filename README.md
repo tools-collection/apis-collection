@@ -103,6 +103,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [Redtube Api](./pages/redtube-api/README.md) - The Redtube API
 
 ### AI & ML 🤖
+- [AI K-Stock Data](./pages/ai-k-stock-data/README.md) - Free, keyless Korean stock data API — KOSPI·KOSDAQ·KONEX T+1 settled closing prices, DART disclosures with receipt time, earnings, PER/PBR, daily history and rankings — as JSON/CSV and a remote MCP server 🆓
 - [Amazon MI API](./pages/amazon-mi-api/README.md) - Amazon Machine Learning API simplifies the process of making predictions that require lots of expertise around model building, data cleansing and statistical analysis
 - [Amazon Transcribe](./pages/amazon-transcribe/README.md) - Automatically convert speech to text
 - [Anthropic Claude](./pages/anthropic/README.md) - Anthropic&#x27;s API provides access to the Claude 4 family of AI models (Claude Opus 4, Sonnet 4, Haiku 4) for text generation, analysis, coding assistance, vision tasks, and extended 1M-token context windows
@@ -1030,6 +1031,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 ### Finance & Economics 🏦
 - [1Forge.com](./pages/1forge-com/README.md) - Real-time forex and crypto quotes via JSON and WebSocket
 - [Afex](./pages/afex/README.md) - Send payments to recipients all over the world 24/7 with secure and flexible online platform
+- [AI K-Stock Data](./pages/ai-k-stock-data/README.md) - Free, keyless Korean stock data API — KOSPI·KOSDAQ·KONEX T+1 settled closing prices, DART disclosures with receipt time, earnings, PER/PBR, daily history and rankings — as JSON/CSV and a remote MCP server 🆓
 - [Alpaca Trading](./pages/alpaca-trading/README.md) - Alpaca&#x27;s Trading API provides commission-free stock and crypto trading, market data, and portfolio management 🆓
 - [Barchart OnDemand](./pages/barchart-ondemand/README.md) - Free Market Data APIs for Stock, futures and forex quotes, and historical data
 - [Brex](./pages/brex/README.md) - Brex&#x27;s API provides access to corporate card transactions, expenses, budgets, vendors, and reimbursements
