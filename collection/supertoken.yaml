@@ -1,0 +1,15 @@
+name: SuperToken
+slug: supertoken
+description: Prepaid multi-model AI API with OpenAI-compatible chat completions and Anthropic-compatible messages endpoints. One API key gives access to the 20 models in the current catalog.
+categories:
+  - AI & ML
+type: REST
+is_free: false
+auth_type: bearer
+links:
+  - name: Docs / Website
+    url: https://supertoken.id/docs/
+  - name: Models
+    url: https://supertoken.id/models/
+  - name: Pricing
+    url: https://supertoken.id/pricing/

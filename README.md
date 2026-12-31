@@ -180,6 +180,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [SpeechText.AI API](./pages/speechtext-ai-api/README.md) - Cloud Speech Recognition API
 - [Stability AI](./pages/stability-ai/README.md) - Stability AI&#x27;s API provides access to Stable Diffusion and SDXL models for image generation, editing, and upscaling
 - [SummarizeBot API](./pages/summarizebot-api/README.md) - Multilingual summarization, keywords and sentiment analysis, language recognition, article extraction, comments identification, multimedia analysis, image and face recognition solutions
+- [SuperToken](./pages/supertoken/README.md) - Prepaid multi-model AI API with OpenAI-compatible chat completions and Anthropic-compatible messages endpoints
 - [TasteDive](./pages/tastedive/README.md) - The TasteDive API can be used to integrate recommendations in other products
 - [Telegram Bot](./pages/telegram-bot/README.md) - The Bot API is an HTTP-based interface created for developers keen on building bots for Telegram
 - [TextRazor](./pages/textrazor/README.md) - TextRazor is the world&#x27;s fastest and most accurate Natural Language Processing API
