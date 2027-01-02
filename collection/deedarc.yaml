@@ -1,0 +1,12 @@
+name: DeedArc REST API
+slug: deedarc
+description: >-
+  API for UK bridging-finance workflows, including guest indicative quote checks and scenario calculations, plus a support contact endpoint. These three guest operations are available without an API key. OAuth-protected operations cover saved borrower and lender cases and require a DeedArc account with the appropriate permissions.
+categories:
+  - Finance & Economics
+  - Real Estate
+links:
+  - name: REST API guide
+    url: https://deedarc.com/rest-api/
+  - name: OpenAPI specification
+    url: https://api.deedarc.com/v1/openapi.json
