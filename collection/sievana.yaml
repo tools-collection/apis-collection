@@ -1,0 +1,20 @@
+name: Sievana
+slug: sievana
+description: Email verification API that checks a mailbox over SMTP without sending a message, returns the receiving server's reply as the reason, and reports catch-all domains separately from valid addresses.
+categories:
+  - Validation & Verification
+  - Email & SMS
+type: REST
+is_free: false
+is_active: true
+auth_type: bearer
+rate_limits: 10 requests per second per key
+specification:
+  type: openapi
+  url: https://sievana.com/openapi.yaml
+  version: 3.0.3
+links:
+  - name: Docs / Website
+    url: https://sievana.com/docs
+  - name: Pricing
+    url: https://sievana.com/pricing
