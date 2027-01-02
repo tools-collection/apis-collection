@@ -902,6 +902,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [Resend](./pages/resend/README.md) - Resend is an email API built for developers 🆓
 - [Sakari](./pages/sakari/README.md) - Integrates with 1000+ applications with no code
 - [SendGrid](./pages/sendgrid/README.md) - SendGrid&#x27;s Email API enables sending transactional and marketing emails at scale 🆓
+- [Sievana](./pages/sievana/README.md) - Email verification API that checks a mailbox over SMTP without sending a message, returns the receiving server&#x27;s reply as the reason, and reports catch-all domains separately from valid addresses
 - [Sms And Phone Calls Api - 46elks](./pages/sms-and-phone-calls-api-46elks/README.md) - Integrate SMS, MMS and Phone calls into your applications with just a few lines of code
 - [SparkPost](./pages/sparkpost/README.md) - SparkPost is a cloud based email delivery service that sends 25% of the worlds legitimate emails
 - [Telnyx](./pages/telnyx/README.md) - Build Voice, SMS, Fax, Networking and Cellular IoT applications on a private, purpose-built global communications network
@@ -2202,6 +2203,7 @@ Supported by [Online Tools Collection](https://tools-collection.net)
 - [Phone Validator](./pages/phone-validator/README.md) - Free phone number validation provided by PhoneValidator
 - [PurgoMalum](./pages/purgomalum/README.md) - PurgoMalum is a simple, free, RESTful web service for filtering and removing content of profanity, obscenity and other unwanted text
 - [SecurityTrails](./pages/securitytrails/README.md) - SecurityTrails currently offers three different products that can help you enrich your data, search for information, and find relevant security information for organizations in no time
+- [Sievana](./pages/sievana/README.md) - Email verification API that checks a mailbox over SMTP without sending a message, returns the receiving server&#x27;s reply as the reason, and reports catch-all domains separately from valid addresses
 - [US Street Address](./pages/us-street-address/README.md) - Verify one or more addresses using the SmartyStreets US Street Address API
 - [Validator.Pizza](./pages/validator-pizza/README.md) - pizza is made to prevent users to register to websites with a disposable email address
 - [VATComply.com](./pages/vatcomply-com/README.md) - VAT Number Validation API, Geolocation API, Exchange rates API
